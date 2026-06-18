@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXCUBE Team Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">NEXCUBE Internal Knowledge Check</p>
+      <h1>Bài trắc nghiệm hiểu biết về NEXCUBE</h1>
+      <p class="subtitle">50 câu trắc nghiệm gồm technical, market, business model, strategy và team. Nhập tên trước khi làm bài.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card user-card">
+      <label for="studentName">Tên người làm</label>
+      <input id="studentName" type="text" placeholder="Ví dụ: Lê Huy Hùng" autocomplete="name" />
+      <p class="hint">Kết quả sẽ hiển thị trên web sau khi bấm chấm điểm. Dữ liệu không gửi lên server.</p>
+    </section>
+
+    <section class="toolbar">
+      <div>
+        <strong id="progressText">0/50 câu đã chọn</strong>
+        <div class="progress"><span id="progressBar"></span></div>
+      </div>
+      <button id="resetBtn" type="button" class="secondary">Làm lại</button>
+    </section>
+
+    <form id="quizForm" class="quiz"></form>
+
+    <section class="actions card">
+      <button id="submitBtn" type="button" class="primary">Chấm điểm</button>
+      <button id="reviewBtn" type="button" class="secondary">Hiện/ẩn đáp án đúng</button>
+    </section>
+
+    <section id="result" class="result card hidden" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <p>NEXCUBE Quiz • Static web app for GitHub Pages</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
